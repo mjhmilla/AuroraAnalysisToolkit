@@ -2,14 +2,17 @@ clc;
 close all;
 clear all;
 
-rootDir         = getRootProjectDirectory();
-projectFolders  = getProjectFolders(rootDir);
+rootDir         = getRootProjectDirectoryZL600A();
+projectFolders  = getProjectFoldersZL600A(rootDir);
 
 addpath(projectFolders.aurora600A);
 addpath(projectFolders.common);
 addpath(projectFolders.postprocessing);
 addpath(projectFolders.experiments);
 addpath(fullfile(rootDir,'aurora600A_impedance'));
+
+addpath(fullfile(projectFolders.studyZL600A,'postprocessingZL600A'));
+addpath(fullfile(projectFolders.studyZL600A,'impedanceZL600A'));
 
 %Requires 17 minutes on a ThinkPad laptop with
 % -Intel(R) Core(TM) i7-1165G7 @ 2.80GHz, 

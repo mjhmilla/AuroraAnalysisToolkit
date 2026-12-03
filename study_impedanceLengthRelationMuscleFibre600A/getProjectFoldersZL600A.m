@@ -12,7 +12,7 @@
 %
 %%
 
-function projectFolders = getProjectFolders(rootProjectDirectoryFullPath)
+function projectFolders = getProjectFoldersZFL600A(rootProjectDirectoryFullPath)
 
 currDir = pwd();
 
@@ -37,6 +37,10 @@ assert(flag_rootDirPathValid==1, ['Error: the rootProjectDirectoryFullPath ',...
 projectFolders.root = rootProjectDirectoryFullPath;
 
 projectFolders.main =  fullfile(rootProjectDirectoryFullPath,'main');
+
+projectFolders.studyZL600A =  fullfile(rootProjectDirectoryFullPath,...
+  'study_impedanceLengthRelationMuscleFibre600A');
+
 
 projectFolders.data     = ...
     fullfile(rootProjectDirectoryFullPath,'data' );   

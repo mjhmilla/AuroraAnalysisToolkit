@@ -12,7 +12,7 @@
 %
 %%
 
-function rootDir = getRootProjectDirectory()
+function rootDir = getRootProjectDirectoryZL600A()
 
 localDirContents = dir();
 
