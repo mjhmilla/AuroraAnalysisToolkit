@@ -10,7 +10,7 @@ clear all;
 %    adjustment to account for degradation
 % 3. Impedance plots, both for passive and active data
 
-experimentsToProcess = {'20260326_610A_EDL'};
+experimentsToProcess = {'20260519_610A'};%{'20260326_610A_EDL'};
 %{'20260422_610A_Spring'};
 %{'20260312_610A_EDL_Passive_0'};
 %{'20260305_impedance_elastic_610A'};

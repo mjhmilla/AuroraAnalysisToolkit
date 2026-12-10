@@ -12,7 +12,7 @@ addpath(projectFolders.aurora600A);
 addpath(projectFolders.common);
 addpath(projectFolders.postprocessing);
 
-folder600A = fullfile(projectFolders.data_600A,'20250602');
+folder600A = fullfile(projectFolders.data600A,'20250602');
 
 
 flag_readDataOnly = 1;

@@ -44,6 +44,7 @@ cs=getPaulTolColourSchemes('vibrant');
 for idxSeq = 1:1:length(seqSet)
 
   seqNameNoExt = strrep(seqSet{idxSeq},'.json','');
+  fprintf('\nSequence: %s\n',seqNameNoExt);  
 
   sequenceFileName = fullfile(dataFolder,seqSet{idxSeq});
   sequenceJsonStr = fileread(sequenceFileName);
@@ -79,7 +80,7 @@ for idxSeq = 1:1:length(seqSet)
   end
 
   for idxT=1:1:nSeqFiles
-
+    
     %
     % Fetch the trial data
     %
@@ -183,7 +184,8 @@ for idxSeq = 1:1:length(seqSet)
                   subPlotSettingsSeq.pageHeightCm);
   
   figure(figSeq);
-  print('-dpdf',fullfile(outputPlotFolder,[seqNameNoExt,'.pdf']));     
+  print('-dpdf',fullfile(outputPlotFolder,[seqNameNoExt,'.pdf'])); 
+  saveas(figSeq,fullfile(outputPlotFolder,[seqNameNoExt,'.fig']),'fig');
   close(figSeq);
 
   here=1;
@@ -216,7 +218,7 @@ baseFontSize                  = 8;
 
 
 
-disp('Individual Trials');
+fprintf('\nIndividual Trials\n');
 figTrial=figure;
 
 for idxT=1:1:length(trialSet)
@@ -318,6 +320,7 @@ figTrial = configPlotExporter(figTrial,...
 
 figure(figTrial);
 print('-dpdf',fullfile(outputPlotFolder,[trialName,'.pdf']));     
+saveas(figTrial,fullfile(outputPlotFolder,[trialName,'.fig']),'fig');
 close(figTrial);
 
 
